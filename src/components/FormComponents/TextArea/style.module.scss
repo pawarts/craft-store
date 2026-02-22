@@ -1,0 +1,19 @@
+.textarea {
+    width: var(--input-width);
+    border: var(--input-border);
+    border-radius: var(--input-border-radius);
+
+    padding: var(--input-padding);
+
+    height: 120px;
+
+    background: transparent;
+
+    resize: none;
+
+    transition: .05s;
+
+    &:focus {
+        border: var(--input-border-active);
+    }
+}

@@ -1,0 +1,52 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+// Looking for ways to speed up your queries, or scale easily with your serverless or edge functions?
+// Try Prisma Accelerate: https://pris.ly/cli/accelerate-init
+
+generator client {
+  provider = "prisma-client"
+  output   = "../src/generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+// prisma/schema.prisma
+
+model User {
+  id            Int       @id @default(autoincrement())
+  username      String    @unique
+  password      String
+  first_name     String    @db.VarChar(150)
+  last_name      String    @db.VarChar(150)
+  email         String    @unique @db.VarChar(150)
+  gender        String
+  phone_number   String    @unique
+  is_staff       Boolean?  @default(false)
+  is_active      Boolean?  @default(false)
+  date_joined    DateTime  @default(now())
+  refresh_token  String?   // необов’язкове
+  is_first_login  Boolean   @default(true)
+
+  avatar        Avatar?
+  avatarId      Int?
+
+  favorites     Product[] @relation("UserFavorites")
+}
+
+model Avatar {
+  id     Int    @id @default(autoincrement())
+  url    String
+  user   User?  @relation(fields: [userId], references: [id])
+  userId Int?   @unique
+}
+
+model Product {
+  id          Int     @id @default(autoincrement())
+  name        String
+  // інші поля продукту
+  favoritedBy User[]  @relation("UserFavorites")
+}
+

@@ -1,0 +1,25 @@
+:root {
+    --dark-black: #181818;
+    --light-color: #f5f5f5;
+    --sub-text-color: #6d6d6d;
+    --not-loaded-gray: #a0a0a0;
+
+    --button-accent-background: var(--dark-black);
+    --button-text-color-light: var(--light-color);
+    --dark-button-background: var(--dark-black);
+
+    /*Aside buttons variables*/
+    --aside-button-border-radius: 15px;
+    --aside-button-padding: 10px 20px;
+
+    /*Form variables*/
+    --form-step-screen-width: calc(var(--input-width) + 100px);
+
+    --input-width: 300px;
+    --input-border: 1px solid var(--dark-black);
+    --input-border-active: 3px solid var(--dark-black);
+    --input-border-radius: 5px;
+    --input-padding: 8px 15px;
+
+    --button-disabled: #2d2d2d;
+}

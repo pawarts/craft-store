@@ -1,0 +1,16 @@
+.screen {
+    .button-back {
+        position: absolute;
+
+        top: 1vw;
+        left: 1vw;
+    }
+    .content {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        
+        width: 100vw;
+        height: 100vh;
+    }
+}

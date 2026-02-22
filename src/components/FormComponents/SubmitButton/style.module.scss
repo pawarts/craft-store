@@ -1,0 +1,17 @@
+.submit-button {
+    display: inline-block;
+
+    width: var(--input-width);
+
+    padding: var(--input-padding);
+
+    border-radius: var(--input-border-radius);
+
+    background: var(--button-accent-background);
+    color: var(--button-text-color-light);
+
+    &:disabled {
+        cursor: pointer;
+        background: var(--button-disabled);
+    }
+}

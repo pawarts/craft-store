@@ -1,0 +1,15 @@
+.button-link {
+    display: block;
+
+    width: 100%;
+    border: 1px solid var(--dark-black);
+
+    padding: var(--aside-button-padding);
+    padding-left: 0;
+
+    border-radius: var(--aside-button-border-radius);
+
+    cursor: pointer;
+
+    text-align: center;
+}

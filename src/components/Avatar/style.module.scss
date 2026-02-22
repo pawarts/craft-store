@@ -1,0 +1,12 @@
+.avatar {
+    display: inline-block;
+
+    /* --avatar-size: 90px;
+
+    width: var(--avatar-size);
+    height: var(--avatar-size); */
+
+    border-radius: 50%;
+
+    background: var(--not-loaded-gray);
+}

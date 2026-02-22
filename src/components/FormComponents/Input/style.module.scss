@@ -1,0 +1,26 @@
+.form-input {
+    display: flex;
+    flex-direction: column-reverse;
+
+    margin-bottom: 20px;
+
+    .input {
+        width: var(--input-width);
+        border-radius: var(--input-border-radius);
+
+        border: var(--input-border);
+
+
+        padding: var(--input-padding);
+
+        font-size: 16px;
+
+        background: transparent;
+
+        transition: .05s;
+
+        &:focus{
+            border: var(--input-border-active);
+        }
+    }
+}

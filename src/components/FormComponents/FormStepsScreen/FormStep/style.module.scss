@@ -1,0 +1,7 @@
+.signup_step {
+    display: flex;
+    flex-direction: column;
+
+    min-width: var(--form-step-screen-width);
+    transition: 0.5s;
+}

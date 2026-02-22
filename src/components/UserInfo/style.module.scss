@@ -1,0 +1,16 @@
+.header {
+    display: flex;
+    align-items: center;
+    gap: 2vw;
+
+    .user-info {
+        .login {
+            font-size: 20px;
+        }
+        .slug {
+            font-size: 14px;
+            font-weight: 400;
+            color: var(--sub-text-color);
+        }
+    }
+}
